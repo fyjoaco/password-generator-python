@@ -1,0 +1,4 @@
+pyperclip
+
+pip install pyperclip
+python main.py
